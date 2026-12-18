@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satendra Mehndi Artist | Where Art Meets Tradition</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forestDark: '#102D26',
+            emeraldBrand: '#164B3B',
+            antiqueGold: '#C6A15B',
+            warmIvory: '#FAF7F0',
+            champagneBeige: '#E8DCC8',
+            darkCharcoal: '#252525',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #FAF7F0; color: #252525; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .luxury-jaali {
+      background-image: radial-gradient(circle at 18px 18px, rgba(198, 161, 91, 0.14) 1.2px, transparent 0);
+      background-size: 36px 36px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-antiqueGold selection:text-forestDark">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-forestDark/95 backdrop-blur-md border-b border-antiqueGold/30 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full border border-antiqueGold/70 bg-emeraldBrand/60 flex items-center justify-center text-antiqueGold text-lg">✦</div>
+        <div>
+          <span id="nav-brand" class="font-serif text-xl sm:text-2xl font-bold text-warmIvory block leading-none">Satendra Mehndi Artist</span>
+          <span class="text-[10px] uppercase tracking-[0.25em] text-antiqueGold">Luxury Bridal Mehndi</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-warmIvory/90">
+        <a href="#home" class="hover:text-antiqueGold transition">Home</a>
+        <a href="#about" class="hover:text-antiqueGold transition">About</a>
+        <a href="#gallery" class="hover:text-antiqueGold transition">Collection</a>
+        <a href="#booking" class="hover:text-antiqueGold transition">Book Now</a>
+        <a href="#reviews" class="hover:text-antiqueGold transition">Memories</a>
+        <a href="#contact" class="hover:text-antiqueGold transition">Contact</a>
+        <a id="nav-call" href="tel:+919258298264" class="px-5 py-2 rounded-full bg-antiqueGold text-forestDark font-semibold hover:bg-warmIvory transition">📞 92582 98264</a>
+      </nav>
+      <button onclick="openAdminModal()" class="lg:hidden text-xs px-3 py-1.5 rounded-full border border-antiqueGold text-antiqueGold">Admin</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-forestDark">
+    <img id="hero-bg" src="https://images.unsplash.com/photo-1505932794465-147d1f1b2c97?auto=format&fit=crop&w=1800&q=85" alt="Bridal Mehndi" class="absolute inset-0 w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-r from-forestDark/95 via-forestDark/80 to-forestDark/45"></div>
+    <div class="absolute inset-0 luxury-jaali pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-24">
+      <div class="max-w-2xl">
+        <span class="inline-block px-4 py-1.5 rounded-full border border-antiqueGold/60 bg-emeraldBrand/50 text-antiqueGold text-xs tracking-[0.22em] uppercase mb-6">
+          100% Organic &amp; Rich Dark-Staining Henna
+        </span>
+        <h1 id="hero-heading" class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold text-warmIvory leading-[1.1] mb-6">
+          Where Art Meets Tradition
+        </h1>
+        <p id="hero-subtitle" class="text-lg sm:text-xl text-champagneBeige font-light leading-relaxed mb-10">
+          Creating Timeless Mehndi Designs for Your Special Moments.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#booking" class="px-7 py-4 rounded-full bg-antiqueGold text-forestDark font-semibold hover:bg-warmIvory transition shadow-xl">
+            Book Your Appointment
+          </a>
+          <a href="#gallery" class="px-7 py-4 rounded-full border border-antiqueGold text-warmIvory font-semibold hover:bg-antiqueGold/15 transition">
+            Explore Our Collection →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & WHY CHOOSE US -->
+  <section id="about" class="py-24 bg-warmIvory border-b border-champagneBeige">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+        <div class="rounded-3xl overflow-hidden border-2 border-antiqueGold/50 shadow-xl aspect-[4/3]">
+          <img src="https://images.pexels.com/photos/12899814/pexels-photo-12899814.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Satendra Mehndi Artist" class="w-full h-full object-cover" />
+        </div>
+        <div class="space-y-5">
+          <span class="text-xs uppercase tracking-[0.28em] text-emeraldBrand font-semibold">Heritage &amp; Craftsmanship</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-bold text-forestDark">About Satendra Mehndi Artist</h2>
+          <div class="w-20 h-0.5 bg-antiqueGold"></div>
+          <p id="about-text" class="text-darkCharcoal/85 leading-relaxed text-base sm:text-lg">
+            With over a decade of mastery in royal bridal, Rajasthani, and contemporary Arabic mehndi, Satendra Mehndi Artist crafts intricate, dark-staining organic henna artistry tailored to celebrate your most cherished wedding moments.
+          </p>
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-champagneBeige">
+            <div><p class="font-serif text-3xl font-bold text-forestDark">10+</p><p class="text-xs text-emeraldBrand uppercase">Years Experience</p></div>
+            <div><p class="font-serif text-3xl font-bold text-forestDark">1,200+</p><p className="text-xs text-emeraldBrand uppercase">Happy Brides</p></div>
+            <div><p class="font-serif text-3xl font-bold text-forestDark">100%</p><p class="text-xs text-emeraldBrand uppercase">Organic Stain</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.28em] text-emeraldBrand font-semibold">The Satendra Promise</span>
+        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-forestDark mt-2">Why Choose Us</h3>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-antiqueGold/35 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-forestDark text-antiqueGold flex items-center justify-center mb-4 text-xl">🌿</div>
+          <h4 class="font-serif text-xl font-bold text-forestDark mb-2">100% Pure Organic Henna</h4>
+          <p class="text-sm text-darkCharcoal/75">Chemical-free Sojat henna blended with essential oils for a deep, lasting maroon stain.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-antiqueGold/35 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-forestDark text-antiqueGold flex items-center justify-center mb-4 text-xl">👑</div>
+          <h4 class="font-serif text-xl font-bold text-forestDark mb-2">Master Bridal Precision</h4>
+          <p class="text-sm text-darkCharcoal/75">Bespoke dulha-dulhan portraits, jaali work, and intricate storytelling motifs.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-antiqueGold/35 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-forestDark text-antiqueGold flex items-center justify-center mb-4 text-xl">⏱️</div>
+          <h4 class="font-serif text-xl font-bold text-forestDark mb-2">Punctual &amp; Hygienic</h4>
+          <p class="text-sm text-darkCharcoal/75">Dedicated team for bridal &amp; guest mehndi with zero delays on your wedding day.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-antiqueGold/35 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-forestDark text-antiqueGold flex items-center justify-center mb-4 text-xl">✨</div>
+          <h4 class="font-serif text-xl font-bold text-forestDark mb-2">Destination Weddings</h4>
+          <p class="text-sm text-darkCharcoal/75">Available for bridal home appointments and destination weddings across India.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANCED MEHNDI GALLERY -->
+  <section id="gallery" class="py-24 bg-warmIvory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.28em] text-emeraldBrand font-semibold">Popular Mehndi Designs</span>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-forestDark mt-2 mb-4">Our Royal Collection</h2>
+        <div class="w-24 h-0.5 bg-antiqueGold mx-auto"></div>
+      </div>
+
+      <div id="category-tabs" class="flex flex-wrap justify-center gap-2.5 mb-12"></div>
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="this.classList.add('hidden')">
+    <div class="relative max-w-3xl w-full bg-forestDark rounded-2xl overflow-hidden border border-antiqueGold/50" onclick="event.stopPropagation()">
+      <button onclick="document.getElementById('lightbox').classList.add('hidden')" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-forestDark/80 text-warmIvory border border-antiqueGold/40 font-bold">✕</button>
+      <img id="lb-img" src="" alt="" class="w-full max-h-[75vh] object-contain bg-black" />
+      <div class="p-5 flex items-center justify-between">
+        <div>
+          <p id="lb-cat" class="text-xs uppercase tracking-widest text-antiqueGold"></p>
+          <h3 id="lb-title" class="font-serif text-xl text-warmIvory"></h3>
+        </div>
+        <a href="#booking" onclick="document.getElementById('lightbox').classList.add('hidden')" class="px-5 py-2.5 rounded-full bg-antiqueGold text-forestDark text-sm font-semibold">Book This Design</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ONLINE BOOKING SYSTEM -->
+  <section id="booking" class="py-24 bg-forestDark text-warmIvory luxury-jaali">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.28em] text-antiqueGold font-semibold">Reserve Your Celebration</span>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold mt-2 mb-4">Book Your Appointment</h2>
+        <p class="text-champagneBeige/85 text-sm sm:text-base">Lock your wedding or festive date in advance for bespoke bridal mehndi artistry.</p>
+      </div>
+
+      <div class="bg-warmIvory text-darkCharcoal rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-antiqueGold/60">
+        <form id="booking-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold mb-1.5">Customer Name *</label>
+            <input required id="b-name" type="text" placeholder="e.g. Priya Sharma" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5">Mobile Number *</label>
+            <input required id="b-phone" type="tel" placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5">Event Type *</label>
+            <select id="b-event" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white">
+              <option>Wedding / Bridal</option>
+              <option>Engagement / Ring Ceremony</option>
+              <option>Karwa Chauth / Teej / Festival</option>
+              <option>Sangeet / Guest Mehndi</option>
+              <option>Baby Shower / Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5">Mehndi Design Type *</label>
+            <select id="b-design" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white"></select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5">Booking Date *</label>
+            <input required id="b-date" type="date" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5">Preferred Time *</label>
+            <select id="b-time" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white">
+              <option>Morning (10:00 AM)</option>
+              <option>Afternoon (1:00 PM)</option>
+              <option>Evening (4:00 PM)</option>
+              <option>Night (7:00 PM)</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-semibold mb-1.5">Event Location *</label>
+            <input required id="b-location" type="text" placeholder="House No, Area, City" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-semibold mb-1.5">Additional Requirements</label>
+            <textarea id="b-req" rows="2" placeholder="Custom portraits, number of guests, etc." class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white"></textarea>
+          </div>
+          <div class="sm:col-span-2">
+            <button type="submit" class="w-full py-4 rounded-full bg-forestDark text-antiqueGold font-semibold text-lg hover:bg-emeraldBrand transition shadow-lg">
+              Confirm Booking Request
+            </button>
+          </div>
+        </form>
+
+        <div id="booking-success" class="hidden text-center py-8 space-y-4">
+          <div class="text-5xl">✅</div>
+          <h3 class="font-serif text-3xl font-bold text-forestDark">Booking Confirmed!</h3>
+          <p id="booking-ref" class="text-darkCharcoal/80"></p>
+          <div class="flex flex-wrap justify-center gap-3 pt-2">
+            <a id="booking-wa-link" href="#" target="_blank" class="px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold shadow-lg">
+              Send Confirmation on WhatsApp
+            </a>
+            <button onclick="resetBookingForm()" class="px-6 py-3 rounded-full border border-forestDark/30 font-medium">
+              Book Another Date
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO REVIEWS: REAL STORIES, BEAUTIFUL MEMORIES -->
+  <section id="reviews" class="py-24 bg-champagneBeige/45">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs uppercase tracking-[0.28em] text-emeraldBrand font-semibold">Bridal Video Testimonials</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-bold text-forestDark mt-2">Real Stories, Beautiful Memories</h2>
+        </div>
+        <button onclick="document.getElementById('review-form-box').classList.toggle('hidden')" class="px-6 py-3 rounded-full bg-forestDark text-antiqueGold font-semibold text-sm self-start">
+          + Share Your Video Review
+        </button>
+      </div>
+
+      <form id="review-form-box" class="hidden mb-10 bg-warmIvory p-6 rounded-2xl border border-antiqueGold/60 max-w-xl space-y-3 shadow-lg">
+        <h3 class="font-serif text-2xl font-bold text-forestDark">Submit Video Review</h3>
+        <input required id="r-name" type="text" placeholder="Your Name" class="w-full px-4 py-2.5 rounded-xl border border-forestDark/20 bg-white" />
+        <textarea required id="r-text" rows="2" placeholder="Share your mehndi experience..." class="w-full px-4 py-2.5 rounded-xl border border-forestDark/20 bg-white"></textarea>
+        <input required id="r-file" type="file" accept="video/*" class="text-sm" />
+        <button type="submit" class="px-6 py-2.5 rounded-full bg-antiqueGold text-forestDark font-semibold">Submit Review</button>
+      </form>
+
+      <div id="reviews-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER TESTIMONIALS -->
+  <section class="py-20 bg-warmIvory border-t border-champagneBeige">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.28em] text-emeraldBrand font-semibold">Client Love</span>
+        <h2 class="font-serif text-4xl font-bold text-forestDark mt-2">Customer Testimonials</h2>
+      </div>
+      <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT, MAP & FOOTER -->
+  <section id="contact" class="py-20 bg-champagneBeige/35">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-5">
+        <span class="text-xs uppercase tracking-[0.28em] text-emeraldBrand font-semibold">Get In Touch</span>
+        <h2 class="font-serif text-4xl font-bold text-forestDark">Contact Satendra Mehndi Artist</h2>
+        <p id="address-display" class="text-darkCharcoal/85">📍 Available for Bridal Home Visits &amp; Destination Weddings Across India</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a id="contact-call-btn" href="tel:+919258298264" class="px-5 py-3 rounded-full bg-forestDark text-antiqueGold font-semibold text-sm">📞 Call 92582 98264</a>
+          <a href="https://wa.me/919258298264?text=Hello%20Satendra%20Mehndi%20Artist%2C%20I%20am%20interested%20in%20booking%20your%20mehndi%20services.%20Please%20share%20the%20details." target="_blank" class="px-5 py-3 rounded-full bg-[#25D366] text-white font-semibold text-sm">💬 WhatsApp Booking</a>
+          <a id="contact-email-btn" href="mailto:hariomkunar7771@gmail.com" class="px-5 py-3 rounded-full border border-forestDark text-forestDark font-semibold text-sm">✉️ hariomkunar7771@gmail.com</a>
+        </div>
+        <a href="https://instagram.com" target="_blank" class="inline-block text-sm font-semibold text-emeraldBrand hover:underline pt-2">
+          📸 Follow @satendramehndiartist on Instagram
+        </a>
+      </div>
+      <div class="rounded-2xl overflow-hidden border-2 border-antiqueGold/50 shadow-lg h-80">
+        <iframe id="map-iframe" class="w-full h-full border-0" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.83923192776!2d77.06889754725782!3d28.52758200617607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-forestDark text-champagneBeige py-10 border-t border-antiqueGold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <h3 class="font-serif text-2xl text-warmIvory font-bold">Satendra Mehndi Artist</h3>
+        <p class="text-xs text-antiqueGold mt-1">Bridal • Rajasthani • Arabic • Engagement • Festival Mehndi</p>
+      </div>
+      <div class="text-sm text-center sm:text-right space-y-1">
+        <p>📞 +91 92582 98264 • ✉️ hariomkunar7771@gmail.com</p>
+        <button onclick="openAdminModal()" class="text-xs text-antiqueGold underline">Admin Portal Login</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CALL & WHATSAPP -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <a href="tel:+919258298264" title="Call Now" class="w-14 h-14 rounded-full bg-forestDark text-antiqueGold border-2 border-antiqueGold shadow-xl flex items-center justify-center text-xl hover:scale-110 transition">📞</a>
+    <a href="https://wa.me/919258298264?text=Hello%20Satendra%20Mehndi%20Artist%2C%20I%20am%20interested%20in%20booking%20your%20mehndi%20services.%20Please%20share%20the%20details." target="_blank" title="WhatsApp" class="w-14 h-14 rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center text-2xl hover:scale-110 transition">💬</a>
+  </div>
+
+  <!-- ADMIN MODAL -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-warmIvory text-darkCharcoal w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-8 border-2 border-antiqueGold relative">
+      <button onclick="document.getElementById('admin-modal').classList.add('hidden')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-forestDark text-warmIvory font-bold">✕</button>
+
+      <!-- Admin Login -->
+      <div id="admin-login-view" class="max-w-sm mx-auto py-8 space-y-4">
+        <h2 class="font-serif text-3xl font-bold text-center text-forestDark">Satendra Admin</h2>
+        <p class="text-xs text-center text-emeraldBrand">Sign in to manage Gallery, Bookings &amp; Content</p>
+        <input id="a-user" type="text" placeholder="Username (SATENDRA)" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white" />
+        <input id="a-pass" type="password" placeholder="Password" class="w-full px-4 py-3 rounded-xl border border-forestDark/20 bg-white" />
+        <button onclick="adminLogin()" class="w-full py-3.5 rounded-full bg-forestDark text-antiqueGold font-semibold">Sign In</button>
+      </div>
+
+      <!-- Admin Panel -->
+      <div id="admin-panel-view" class="hidden space-y-6">
+        <h2 class="font-serif text-3xl font-bold text-forestDark">Admin Management Dashboard</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3" id="admin-stats"></div>
+
+        <!-- Bookings -->
+        <div class="border-t pt-5">
+          <h3 class="font-serif text-xl font-bold text-forestDark mb-3">Booking Management</h3>
+          <div id="admin-bookings-list" class="space-y-2.5"></div>
+        </div>
+
+        <!-- Gallery CRUD + Bulk -->
+        <div class="border-t pt-5 space-y-4">
+          <div class="flex flex-wrap justify-between items-center gap-2">
+            <h3 class="font-serif text-xl font-bold text-forestDark">Gallery CRUD (Add, Edit, Replace, Bulk Delete)</h3>
+            <button id="bulk-del-btn" onclick="adminBulkDelete()" class="hidden px-4 py-1.5 rounded-full bg-red-600 text-white text-xs font-semibold">Delete Selected</button>
+          </div>
+          <div class="bg-white p-4 rounded-xl border space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <input id="new-p-title" type="text" placeholder="Photo Title" class="px-3 py-2 rounded-lg border" />
+              <select id="new-p-cat" class="px-3 py-2 rounded-lg border"></select>
+              <input id="new-p-file" multiple type="file" accept="image/*" class="text-xs" onchange="previewUploadFiles(this.files)" />
+            </div>
+            <div id="upload-preview" class="flex flex-wrap gap-2"></div>
+            <button onclick="adminAddPhotos()" class="px-5 py-2 rounded-full bg-forestDark text-antiqueGold text-sm font-semibold">Upload &amp; Publish</button>
+          </div>
+          <div id="admin-gallery-list" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+        </div>
+
+        <!-- Video Reviews -->
+        <div class="border-t pt-5 space-y-3">
+          <h3 class="font-serif text-xl font-bold text-forestDark">Video Review Management</h3>
+          <div id="admin-reviews-list" class="space-y-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const defaultCategories = ['Bridal Mehndi', 'Arabic Mehndi', 'Rajasthani Mehndi', 'Traditional Mehndi', 'Engagement Mehndi', 'Simple Mehndi', 'Groom Mehndi', 'Festival Mehndi'];
+    const defaultPhotos = [
+      { id: 1, title: 'Royal Full-Arm Bridal Mehndi', cat: 'Bridal Mehndi', url: 'https://images.unsplash.com/photo-1505932794465-147d1f1b2c97?auto=format&fit=crop&w=900&q=80' },
+      { id: 2, title: 'Rajasthani Dulha-Dulhan Portrait', cat: 'Rajasthani Mehndi', url: 'https://images.pexels.com/photos/2114229/pexels-photo-2114229.jpeg?auto=compress&cs=tinysrgb&w=900' },
+      { id: 3, title: 'Sacred Engagement Hands & Rings', cat: 'Engagement Mehndi', url: 'https://images.unsplash.com/photo-1770823218239-996df9afcff0?auto=format&fit=crop&w=900&q=80' },
+      { id: 4, title: 'Heritage Traditional Bridal Art', cat: 'Traditional Mehndi', url: 'https://images.unsplash.com/photo-1770346279037-89853a3e8c60?auto=format&fit=crop&w=900&q=80' },
+      { id: 5, title: 'Modern Arabic Floral Mandala', cat: 'Arabic Mehndi', url: 'https://images.unsplash.com/photo-1653137790376-8f7f92afe14e?auto=format&fit=crop&w=900&q=80' },
+      { id: 6, title: 'Groom & Bride Ceremonial Henna', cat: 'Groom Mehndi', url: 'https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=900&q=80' },
+      { id: 7, title: 'Festive Karwa Chauth Design', cat: 'Festival Mehndi', url: 'https://images.pexels.com/photos/12899814/pexels-photo-12899814.jpeg?auto=compress&cs=tinysrgb&w=900' },
+      { id: 8, title: 'Minimalist Elegant Palm Art', cat: 'Simple Mehndi', url: 'https://images.unsplash.com/photo-1683912832326-fdc7912cf195?auto=format&fit=crop&w=900&q=80' }
+    ];
+    const defaultTestimonials = [
+      { name: 'Ananya Verma', event: 'Royal Bridal Mehndi', quote: 'Satendra ji crafted breathtaking bridal mehndi with our wedding portraits. The stain turned deep maroon by morning!' },
+      { name: 'Riya & Kabir', event: 'Engagement & Sangeet', quote: 'Punctual, hygienic, and extraordinarily detailed. Every guest loved their Arabic and minimalist designs.' },
+      { name: 'Meera Rajput', event: 'Rajasthani Wedding', quote: 'True luxury artistry. The organic henna smelled amazing and stayed dark for over two weeks.' }
+    ];
+
+    let photos = JSON.parse(localStorage.getItem('sat_photos')) || defaultPhotos;
+    let bookings = JSON.parse(localStorage.getItem('sat_bookings')) || [];
+    let reviews = JSON.parse(localStorage.getItem('sat_reviews')) || [];
+    let selectedCat = 'All';
+    let selectedPhotoIds = [];
+
+    function renderGallery() {
+      document.getElementById('category-tabs').innerHTML = ['All', ...defaultCategories].map(c =>
+        `<button onclick="selectedCat='${c}';renderGallery()" class="px-4 py-2 rounded-full text-sm font-medium transition ${selectedCat === c ? 'bg-forestDark text-antiqueGold shadow' : 'bg-champagneBeige/70 text-forestDark'}">${c}</button>`
+      ).join('');
+
+      const list = selectedCat === 'All' ? photos : photos.filter(p => p.cat === selectedCat);
+      document.getElementById('gallery-grid').innerHTML = list.map(p => `
+        <div onclick="openLightbox('${p.url}','${p.cat}','${p.title.replace(/'/g,"")}')" class="group relative rounded-2xl overflow-hidden border border-antiqueGold/35 aspect-[4/5] shadow-sm cursor-pointer">
+          <img src="${p.url}" alt="${p.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-forestDark/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-0 p-4">
+            <span class="text-[11px] uppercase tracking-wider text-antiqueGold font-semibold">${p.cat}</span>
+            <h3 class="font-serif text-lg text-warmIvory font-semibold">${p.title}</h3>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('b-design').innerHTML = defaultCategories.map(c => `<option>${c}</option>`).join('');
+      document.getElementById('new-p-cat').innerHTML = defaultCategories.map(c => `<option>${c}</option>`).join('');
+    }
+
+    function openLightbox(url, cat, title) {
+      document.getElementById('lb-img').src = url;
+      document.getElementById('lb-cat').innerText = cat;
+      document.getElementById('lb-title').innerText = title;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    function renderReviews() {
+      const approved = reviews.filter(r => r.approved);
+      document.getElementById('reviews-grid').innerHTML = approved.length === 0
+        ? `<div class="col-span-full text-center py-10 bg-warmIvory rounded-2xl border border-antiqueGold/35 text-darkCharcoal/70">Share your bridal mehndi video story with us using the button above!</div>`
+        : approved.map(r => `
+          <div class="bg-white rounded-2xl overflow-hidden border border-antiqueGold/40 shadow-md">
+            <video src="${r.url}" controls class="w-full h-64 object-cover bg-black"></video>
+            <div class="p-4">
+              <div class="text-antiqueGold text-sm mb-1">★★★★★</div>
+              <p class="text-sm italic text-darkCharcoal/85">"${r.text}"</p>
+              <p class="font-serif font-bold text-forestDark mt-2">— ${r.name}</p>
+            </div>
+          </div>
+        `).join('');
+    }
+
+    function renderTestimonials() {
+      document.getElementById('testimonials-grid').innerHTML = defaultTestimonials.map(t => `
+        <div class="bg-white p-7 rounded-2xl border border-antiqueGold/40 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-antiqueGold mb-2">★★★★★</div>
+            <p class="text-sm italic text-darkCharcoal/85 leading-relaxed">"${t.quote}"</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-champagneBeige/60">
+            <p class="font-serif font-bold text-forestDark">${t.name}</p>
+            <p class="text-xs text-emeraldBrand">${t.event}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('booking-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const phone = document.getElementById('b-phone').value.trim();
+      const date = document.getElementById('b-date').value;
+      if (bookings.some(b => b.phone === phone && b.date === date && b.status !== 'Rejected')) {
+        return alert('A booking for this mobile number and date already exists!');
+      }
+      const b = {
+        id: 'SM' + Math.floor(1000 + Math.random() * 9000),
+        name: document.getElementById('b-name').value,
+        phone,
+        event: document.getElementById('b-event').value,
+        design: document.getElementById('b-design').value,
+        date,
+        time: document.getElementById('b-time').value,
+        location: document.getElementById('b-location').value,
+        status: 'Pending'
+      };
+      bookings.unshift(b);
+      localStorage.setItem('sat_bookings', JSON.stringify(bookings));
+
+      document.getElementById('booking-form').classList.add('hidden');
+      document.getElementById('booking-success').classList.remove('hidden');
+      document.getElementById('booking-ref').innerText = `Reference #${b.id} for ${b.name} on ${b.date}.`;
+      document.getElementById('booking-wa-link').href = `https://wa.me/919258298264?text=${encodeURIComponent(`Hello Satendra Mehndi Artist, I submitted booking #${b.id}.\nName: ${b.name}\nDate: ${b.date} (${b.time})\nDesign: ${b.design}\nLocation: ${b.location}`)}`;
+    });
+
+    function resetBookingForm() {
+      document.getElementById('booking-form').reset();
+      document.getElementById('booking-form').classList.remove('hidden');
+      document.getElementById('booking-success').classList.add('hidden');
+    }
+
+    document.getElementById('review-form-box').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const file = document.getElementById('r-file').files[0];
+      const url = URL.createObjectURL(file);
+      reviews.unshift({ id: Date.now(), name: document.getElementById('r-name').value, text: document.getElementById('r-text').value, url, approved: false });
+      localStorage.setItem('sat_reviews', JSON.stringify(reviews));
+      alert('Review submitted! Admin will approve it shortly.');
+      e.target.reset();
+      e.target.classList.add('hidden');
+    });
+
+    function openAdminModal() { document.getElementById('admin-modal').classList.remove('hidden'); }
+
+    function adminLogin() {
+      if (document.getElementById('a-user').value === 'SATENDRA' && document.getElementById('a-pass').value === 'SATENDRA123') {
+        document.getElementById('admin-login-view').classList.add('hidden');
+        document.getElementById('admin-panel-view').classList.remove('hidden');
+        renderAdmin();
+      } else { alert('Invalid username or password!'); }
+    }
+
+    function renderAdmin() {
+      document.getElementById('admin-stats').innerHTML = [
+        ['Total Bookings', bookings.length],
+        ['Pending', bookings.filter(b => b.status === 'Pending').length],
+        ['Confirmed', bookings.filter(b => b.status === 'Confirmed').length],
+        ['Completed', bookings.filter(b => b.status === 'Completed').length],
+        ['Photos', photos.length],
+        ['Reviews', reviews.length]
+      ].map(([l, v]) => `<div class="bg-white p-3 rounded-xl border"><b>${v}</b><br><span class="text-[11px] text-emeraldBrand">${l}</span></div>`).join('');
+
+      document.getElementById('admin-bookings-list').innerHTML = bookings.length === 0 ? '<p class="text-sm">No bookings yet.</p>' : bookings.map((b, i) => `
+        <div class="bg-white p-3 rounded-xl border flex flex-wrap justify-between items-center gap-2 text-sm">
+          <div><b>${b.name}</b> (${b.phone}) • ${b.date} • ${b.design} • <span class="font-semibold text-emeraldBrand">${b.status}</span></div>
+          <div class="flex gap-2">
+            <select onchange="bookings[${i}].status=this.value;localStorage.setItem('sat_bookings',JSON.stringify(bookings));renderAdmin()" class="border rounded px-2 py-1 text-xs">
+              <option ${b.status==='Pending'?'selected':''}>Pending</option>
+              <option ${b.status==='Confirmed'?'selected':''}>Confirmed</option>
+              <option ${b.status==='Completed'?'selected':''}>Completed</option>
+              <option ${b.status==='Rejected'?'selected':''}>Rejected</option>
+            </select>
+            <button onclick="if(confirm('Delete booking?')){bookings.splice(${i},1);localStorage.setItem('sat_bookings',JSON.stringify(bookings));renderAdmin()}" class="text-red-600 text-xs">Delete</button>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('admin-gallery-list').innerHTML = photos.map((p, i) => `
+        <div class="bg-white rounded-xl overflow-hidden border relative text-xs">
+          <input type="checkbox" onchange="toggleSelectPhoto(${p.id}, this.checked)" class="absolute top-2 left-2 w-4 h-4 z-10" />
+          <img src="${p.url}" class="w-full h-28 object-cover" />
+          <div class="p-2">
+            <p class="font-semibold truncate">${p.title}</p>
+            <div class="flex justify-between mt-1.5 pt-1 border-t">
+              <button onclick="let t=prompt('Edit title:','${p.title.replace(/'/g,"")}');if(t){photos[${i}].title=t;localStorage.setItem('sat_photos',JSON.stringify(photos));renderGallery();renderAdmin()}" class="text-forestDark underline">Edit</button>
+              <button onclick="if(confirm('Permanently delete this photo?')){photos.splice(${i},1);localStorage.setItem('sat_photos',JSON.stringify(photos));renderGallery();renderAdmin()}" class="text-red-600">Delete</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('admin-reviews-list').innerHTML = reviews.map((r, i) => `
+        <div class="bg-white p-3 rounded-xl border flex flex-wrap justify-between items-center gap-2 text-sm">
+          <span><b>${r.name}</b>: ${r.text}</span>
+          <div class="flex gap-2">
+            <button onclick="reviews[${i}].approved=!reviews[${i}].approved;localStorage.setItem('sat_reviews',JSON.stringify(reviews));renderAdmin();renderReviews()" class="px-3 py-1 rounded bg-forestDark text-antiqueGold text-xs">${r.approved ? 'Approved' : 'Approve'}</button>
+            <button onclick="if(confirm('Delete review?')){reviews.splice(${i},1);localStorage.setItem('sat_reviews',JSON.stringify(reviews));renderAdmin();renderReviews()}" class="text-red-600 text-xs">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleSelectPhoto(id, checked) {
+      if (checked) selectedPhotoIds.push(id);
+      else selectedPhotoIds = selectedPhotoIds.filter(x => x !== id);
+      document.getElementById('bulk-del-btn').classList.toggle('hidden', selectedPhotoIds.length === 0);
+    }
+
+    function adminBulkDelete() {
+      if (!confirm(`Permanently delete ${selectedPhotoIds.length} selected photos?`)) return;
+      photos = photos.filter(p => !selectedPhotoIds.includes(p.id));
+      selectedPhotoIds = [];
+      localStorage.setItem('sat_photos', JSON.stringify(photos));
+      document.getElementById('bulk-del-btn').classList.add('hidden');
+      renderGallery(); renderAdmin();
+    }
+
+    function previewUploadFiles(files) {
+      const box = document.getElementById('upload-preview');
+      box.innerHTML = Array.from(files).map(f => `<img src="${URL.createObjectURL(f)}" class="w-16 h-16 object-cover rounded border" />`).join('');
+    }
+
+    function adminAddPhotos() {
+      const title = document.getElementById('new-p-title').value;
+      const cat = document.getElementById('new-p-cat').value;
+      const files = document.getElementById('new-p-file').files;
+      if (!files.length) return alert('Select at least one image');
+      Array.from(files).forEach(file => {
+        const reader = new FileReader();
+        reader.onload = ev => {
+          photos.unshift({ id: Date.now() + Math.random(), title: title || file.name, cat, url: ev.target.result });
+          localStorage.setItem('sat_photos', JSON.stringify(photos));
+          renderGallery(); renderAdmin();
+        };
+        reader.readAsDataURL(file);
+      });
+      document.getElementById('upload-preview').innerHTML = '';
+      document.getElementById('new-p-title').value = '';
+    }
+
+    renderGallery();
+    renderReviews();
+    renderTestimonials();
+  </script>
+</body>
+</html>
